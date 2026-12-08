@@ -107,6 +107,7 @@ dollar` in $/MWh (the native unit, the name says it). Alert level 0-6 is
   memory only, a restart reads at once).
 - No state budget: at most 12 states and 2 events per read (far under the 300
   per minute of the core).
+- 2026-12-08 — Logo: permitted; https://www.caiso.com/legal-regulatory/legal-policies has no logo clause; logo https://www.caiso.com/theme/dist/assets/www-logo-caiso.svg (site header); holder read in the footer.
 
 ## Tests
 

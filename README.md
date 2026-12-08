@@ -58,3 +58,5 @@ architecture and the rules.
 
 Apache-2.0 (see [LICENSE](LICENSE)). Reference and data: see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+California ISO and its logo are trademarks of California Independent System Operator. This integration is unofficial and is not affiliated with, endorsed or sponsored by California Independent System Operator.

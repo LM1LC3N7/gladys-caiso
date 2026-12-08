@@ -204,3 +204,5 @@ fonction de prix marche avec les déclencheurs habituels des appareils Gladys.
 - Données © California ISO. Cette intégration n'est ni affiliée à l'opérateur
   ni approuvée par lui.
 - Lecture seule : l'intégration n'envoie que des requêtes GET.
+
+California ISO et son logo sont des marques de California Independent System Operator. Cette intégration est non officielle, sans lien avec California Independent System Operator ni approuvée par California Independent System Operator.

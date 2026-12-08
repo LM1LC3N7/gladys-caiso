@@ -55,3 +55,5 @@ integration is not affiliated with nor endorsed by the California ISO.
 The test files (`test/helpers/app.js`) copy the layouts of the real answers
 (keys, columns, file names) with made-up numbers; no capture of the ISO's data
 is in this repository.
+
+California ISO and its logo are trademarks of California Independent System Operator. This integration is unofficial and is not affiliated with, endorsed or sponsored by California Independent System Operator.

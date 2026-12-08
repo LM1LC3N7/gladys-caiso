@@ -191,3 +191,5 @@ feature works with the usual device triggers of Gladys.
 - Data © California ISO. This integration is not affiliated with nor endorsed
   by the California ISO.
 - Read-only: the integration only sends GET requests.
+
+California ISO and its logo are trademarks of California Independent System Operator. This integration is unofficial and is not affiliated with, endorsed or sponsored by California Independent System Operator.

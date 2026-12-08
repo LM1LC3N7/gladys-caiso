@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of the California ISO (with its trademark notice)
@@ -51,6 +53,7 @@ the notes of the version's GitHub Release.
   longer shows: said in the docs and the status. Read-only. Wholesale
   prices are not a retail rate: said in the docs, the texts and the status.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-caiso/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-caiso/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-caiso/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-caiso/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-caiso/releases/tag/v0.1.1
